@@ -39,6 +39,7 @@
     ```
     push -u origin features/my_first_branch
     ```
+    **NOTA:** En este paso te pedirá que has login en tu cuenta de github
 1. Haz pull-request y acéptalo desde la web
 1. Vuelvo a cambiarte a master
 
